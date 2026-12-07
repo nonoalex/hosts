@@ -12,3 +12,4 @@ cat /etc/hosts | while read ip nume rest; do
         verifica_host "$nume" "$ip" 8.8.8.8
     fi
 done
+# Contributie: Costributie: Trifu Eduard
